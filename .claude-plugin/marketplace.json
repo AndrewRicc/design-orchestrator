@@ -1,0 +1,12 @@
+{
+  "name": "andrewricc",
+  "description": "Design skills by AndrewRicc",
+  "owner": { "name": "AndrewRicc" },
+  "plugins": [
+    {
+      "name": "design-orchestrator",
+      "description": "Directs other design skills and stops your UI from looking AI-made.",
+      "source": "./"
+    }
+  ]
+}
