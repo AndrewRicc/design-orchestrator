@@ -1,0 +1,7 @@
+{
+  "name": "design-orchestrator",
+  "description": "Directs other design skills and stops your UI from looking AI-made.",
+  "author": { "name": "AndrewRicc" },
+  "repository": "https://github.com/AndrewRicc/design-orchestrator",
+  "license": "MIT"
+}
